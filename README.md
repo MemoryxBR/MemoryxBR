@@ -4,10 +4,6 @@
 
 *Experience in IT Support*
 
-*Seeking my first professional opportunity as a Software Developer*
-
-**Linux Lover - Windows Hater**
-
 ## Skills
 
 ![Static Badge](https://img.shields.io/badge/English%20-%20purple?style=for-the-badge)
