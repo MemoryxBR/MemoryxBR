@@ -7,6 +7,8 @@
 ## Skills
 
 ![Static Badge](https://img.shields.io/badge/English%20-%20purple?style=for-the-badge)
+![Static Badge](https://img.shields.io/badge/python-red?style=for-the-badge)
+
 
 ## OS 💻
 
